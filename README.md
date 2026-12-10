@@ -1,6 +1,6 @@
 # Hello from Jiangsu
 
-I started my career in development as a web frontend developer. Step by step, I learned backend and full-stack development through Node.js, and finally learned Golang.
+I started my career in development as a web frontend developer. Step by step, I learned backend and full-stack development through Node.js, and finally learned Golang and Python.
 
 - Email: <narukeu@outlook.com> and <lukenaby21@gmail.com>
 - Launchpad: [https://launchpad.net/~narukeu](https://launchpad.net/~narukeu)
@@ -8,13 +8,14 @@ I started my career in development as a web frontend developer. Step by step, I 
 ## Languages
 
 ![Go](https://img.shields.io/badge/Go-007D9C?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3671A0?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 ## Libraries & Frameworks
 
 ![React.js](https://img.shields.io/badge/React.js-087EA4?style=flat&logo=react&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-42B883?style=flat&logo=vue.js&logoColor=white)
-![Fasitfy](https://img.shields.io/badge/Fastify-202020?style=flat&logo=fastify&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-EA258D?style=flat&logo=nestjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-008ECE?style=flat&logo=gin&logoColor=white)
